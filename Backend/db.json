@@ -1,0 +1,62 @@
+{
+  "Entity1": [
+    {
+      "id": "1",
+      "name": "Item A",
+      "value": 100
+    },
+    {
+      "id": "2",
+      "name": "Item B",
+      "value": 200
+    }
+  ],
+  "Entity2": [
+    {
+      "id": "1",
+      "description": "Description for Item A",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "description": "Description for Item B",
+      "status": "inactive"
+    }
+  ],
+  "Menu": [
+    {
+      "id": "1",
+      "title": "Menu Réveillon A",
+      "image": "assets/images/menu3.jpg",
+      "approved": true,
+      "mark": 3.5,
+      "reservations": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Menu Réveillon B",
+      "image": "assets/images/menu3.jpg",
+      "approved": true,
+      "reservations": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Menu Réveillon C",
+      "image": "assets/images/menu3.jpg",
+      "approved": true,
+      "reservations": [
+        1,
+        1
+      ]
+    }
+  ]
+}
